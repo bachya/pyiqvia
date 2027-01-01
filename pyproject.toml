@@ -3,7 +3,7 @@ requires = ["poetry-core>=1.0.0"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.black]
-target-version = ["py39"]
+target-version = ["py313"]
 
 [tool.coverage.report]
 exclude_lines = ["raise NotImplementedError", "TYPE_CHECKING"]
@@ -29,7 +29,7 @@ follow_imports = "silent"
 ignore_missing_imports = true
 no_implicit_optional = true
 platform = "linux"
-python_version = "3.10"
+python_version = "3.13"
 show_error_codes = true
 strict_equality = true
 warn_incomplete_stub = true
@@ -51,9 +51,9 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
 ]
@@ -62,7 +62,7 @@ classifiers = [
 aiohttp = ">=3.9.0b0"
 backoff = ">=1.11.1"
 certifi = ">=2023.07.22"
-python = "^3.10"
+python = "^3.13"
 yarl = ">=1.9.2"
 
 [tool.poetry.group.dev.dependencies]
