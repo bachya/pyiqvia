@@ -80,7 +80,7 @@ class Client:
         self.disease = Disease(self)
 
     async def _async_request(
-        self, method: str, url: str, **kwargs: dict[str, Any]
+        self, method: str, url: str, **kwargs: Any
     ) -> dict[str, Any]:
         """Make an API request.
 
