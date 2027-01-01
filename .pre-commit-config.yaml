@@ -121,7 +121,7 @@ repos:
         language: system
         types: [python]
         entry: poetry run pyupgrade
-        args: [--py39-plus, --keep-runtime-typing]
+        args: [--py313-plus, --keep-runtime-typing]
       - id: ruff
         name: 👔 Enforcing style guide with ruff
         language: system

@@ -22,9 +22,9 @@ the [IQVIA™][iqvia] family of websites (such as [Pollen.com][pollen],
 
 `pyiqvia` is currently supported on:
 
-- Python 3.10
-- Python 3.11
-- Python 3.12
+- Python 3.13
+- Python 3.14
+- Python 3.15
 
 # Installation
 
