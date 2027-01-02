@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import asyncio
 import logging
-import sys
 from collections.abc import Awaitable, Callable
 from typing import Any, cast
 from urllib.parse import urlparse
@@ -116,14 +115,16 @@ class Client:
         return cast(dict[str, Any], data)
 
     @staticmethod
-    def _handle_on_giveup(_: dict[str, Any]) -> None:
+    def _handle_on_giveup(details: dict[str, Any]) -> None:
         """Wrap a giveup exception as a RequestError.
+
+        Args:
+            details: The details of the failed call, as provided by backoff.
 
         Raises:
             RequestError: Raised upon a request that has failed with multiple tries.
         """
-        err_info = sys.exc_info()
-        err = err_info[1].with_traceback(err_info[2])  # type: ignore[union-attr]
+        err = details["exception"]
         raise RequestError(err) from err
 
     def _wrap_request_method(
